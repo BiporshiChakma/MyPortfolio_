@@ -237,7 +237,7 @@ export default function Resume() {
               <div className="absolute -inset-2 rounded-2xl border border-blue-400/40" />
 
               <Image
-                src="/profile.jpg"
+                src="/myphoto.png"
                 alt="Biporshi Chakma"
                 width={150}
                 height={175}
@@ -262,7 +262,7 @@ export default function Resume() {
 
             <Section title="Professional Summary">
 
-              <p className="text-sm leading-7 text-slate-600">
+              <p className="text-sm leading-7 text-slate-600 text-justify">
                 A motivated CSE graduate with a strong foundation
                 in programming, frontend development, backend
                 development, and database management. Familiar

@@ -2,10 +2,13 @@
 import {
   ArrowUpRight,
   Code2,
+   UserRound,
+  
   BriefcaseBusiness,
   Sparkles,
 } from "lucide-react";
 
+ 
 // =====================================
 // SKILL GROUPS
 // =====================================
@@ -49,7 +52,6 @@ const skillGroups = [
 
 const skillIcons: Record<string, { slug: string; color: string }> = {
   HTML: { slug: "html5", color: "E34F26" },
-  CSS: { slug: "css3", color: "1572B6" },
   JavaScript: { slug: "javascript", color: "F7DF1E" },
   React: { slug: "react", color: "61DAFB" },
   "Next.js": { slug: "nextdotjs", color: "FFFFFF" },
@@ -64,7 +66,8 @@ const skillIcons: Record<string, { slug: string; color: string }> = {
   Git: { slug: "git", color: "F05032" },
   GitHub: { slug: "github", color: "FFFFFF" },
   SEO: { slug: "google", color: "4285F4" },
-  "Responsive Design": { slug: "css3", color: "1572B6" },
+ postman: { slug: "postman", color: "FF6C37" }
+
 };
 
 // =====================================
@@ -87,7 +90,7 @@ export default function About() {
 
         {/* SECTION HEADER */}
 
-        <div className="mb-14">
+        <div className="mb-5">
 
           <span className="inline-flex items-center gap-2 rounded-full border border-purple-200 bg-white px-4 py-2 text-xs font-bold uppercase tracking-widest text-purple-700">
             <span className="h-2 w-2 rounded-full bg-purple-600" />
@@ -114,31 +117,41 @@ export default function About() {
               INTRODUCTION CARD
           ================================= */}
 
-          <div className="rounded-3xl bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl md:col-span-2 md:row-span-2 lg:p-9">
+          <div className="rounded-3xl bg-white px-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl md:col-span-2 md:row-span-2 lg:p-9">
 
-            <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-purple-100 text-2xl font-extrabold text-purple-700">
-              BC.
-            </div>
 
-            <span className="text-xs font-bold uppercase tracking-widest text-purple-600">
+            <span className="text-xs font-bold uppercase tracking-widest text-purple-600 pl-3">
               Who I Am
             </span>
 
-            <h3 className="mt-4 text-2xl font-semibold leading-tight text-gray-950 sm:text-3xl">
-              An Aspiring Full-Stack Developer passionate about building
-              digital experiences.
-            </h3>
+       
 
-            <div className="mt-6 space-y-4 text-sm leading-7 text-gray-600 sm:text-base">
 
-              <p>
-                I'm passionate about developing modern, responsive,
-                and user-friendly websites and web applications.
-                I enjoy transforming creative ideas into functional
-                digital solutions.
-              </p>
+<div className="flex flex-col items-center justify-between gap-8 md:flex-row md:gap-10">
 
-              <p>
+  {/* PROFILE PHOTO */}
+  <div
+    className="h-48 w-48  shrink-0 rounded-3xl border-4 border-white bg-cover bg-center shadow-lg shadow-purple-200/60 sm:h-56 sm:w-56 lg:h-60 lg:w-60"
+    style={{
+      backgroundImage: "url('/portriat.png')",
+    }}
+  />
+
+  {/* TITLE */}
+  <h3 className="w-full  text-center text-2xl font-semibold leading-tight tracking-tight text-gray-950 sm:text-2xl md:w-[60%] md:text-left lg:text-3xl">
+    An Aspiring Full-Stack Developer passionate about building{" "}
+    <span className="text-purple-600">
+      digital experiences.
+    </span>
+  </h3>
+
+</div>
+
+
+            <div className="mt-6 space-y-4 text-sm leading-7 text-gray-600 sm:text-base justify">
+
+
+              <p className="text-justify">
                 I work with technologies like React, Next.js,
                 JavaScript, Node.js, Express.js, Prisma, MongoDB,
                 and PostgreSQL. I'm continuously learning and
@@ -161,6 +174,10 @@ export default function About() {
             </a>
 
           </div>
+
+
+
+
 
           {/* =================================
               DEVELOPER MINDSET CARD

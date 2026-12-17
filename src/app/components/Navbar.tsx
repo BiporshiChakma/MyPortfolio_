@@ -19,9 +19,16 @@ export default function Navbar() {
     <header className="fixed left-0 top-0 z-50 w-full bg-white shadow-md">
       <div className="flex h-[72px] items-center justify-between px-4 md:px-8">
         <a href="#home" className="flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-full bg-purple-100 text-lg font-bold text-purple-700">
+          {/* <div className="flex h-11 w-11 items-center justify-center rounded-full bg-purple-100 text-lg font-bold text-purple-700">
             BC
-          </div>
+          </div> */}
+        <div
+  className="mb-8 mt-6 flex h-11 w-13 items-center justify-center overflow-hidden rounded-3xl border-2 border-purple-300 bg-cover bg-center shadow-md"
+  style={{
+    backgroundImage: "url('/myphoto.png')",
+  }}
+>
+</div>
           <h2 className="text-lg font-bold md:text-xl">
             Biporshi Chakma
           </h2>

@@ -196,7 +196,7 @@ export default function Hero() {
           {/* Buttons */}
           <div className="mt-10 flex flex-wrap justify-center gap-4 lg:justify-start">
             <a
-              href="/resume.pdf"
+              href="/resume"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 rounded-xl bg-purple-600 px-7 py-4 font-sans text-base font-semibold text-white shadow-lg shadow-purple-600/20 transition duration-300 hover:-translate-y-1 hover:bg-purple-700 hover:shadow-xl"
