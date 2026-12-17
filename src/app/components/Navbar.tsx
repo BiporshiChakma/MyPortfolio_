@@ -23,7 +23,7 @@ export default function Navbar() {
             BC
           </div> */}
         <div
-  className="mb-8 mt-6 flex h-11 w-13 items-center justify-center overflow-hidden rounded-3xl border-2 border-purple-300 bg-cover bg-center shadow-md"
+  className="mb-8 mt-6 flex h-13 w-13 items-center justify-center overflow-hidden rounded-3xl border-2 border-purple-300 bg-cover bg-center shadow-md"
   style={{
     backgroundImage: "url('/myphoto.png')",
   }}
