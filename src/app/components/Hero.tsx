@@ -1,104 +1,5 @@
 
 
-// "use client";
-
-// import { useEffect, useState } from "react";
-// import { ArrowUpRight, Download } from "lucide-react";
-
-// const roles = [
-//   "Web Developer",
-//   "Frontend Developer",
-//   "Backend Developer",
-//   "Full Stack Developer",
-// ];
-
-// export default function Hero() {
-//   const [roleIndex, setRoleIndex] = useState(0);
-//   const [text, setText] = useState("");
-//   const [deleting, setDeleting] = useState(false);
-
-//   useEffect(() => {
-//     const currentRole = roles[roleIndex];
-
-//     const timer = setTimeout(() => {
-//       if (!deleting) {
-//         const nextText = currentRole.substring(0, text.length + 1);
-//         setText(nextText);
-
-//         if (nextText === currentRole) {
-//           setDeleting(true);
-//         }
-//       } else {
-//         const nextText = currentRole.substring(0, text.length - 1);
-//         setText(nextText);
-
-//         if (nextText === "") {
-//           setDeleting(false);
-//           setRoleIndex((prev) => (prev + 1) % roles.length);
-//         }
-//       }
-//     }, deleting ? 50 : text.length === currentRole.length ? 1200 : 100);
-
-//     return () => clearTimeout(timer);
-//   }, [text, deleting, roleIndex]);
-
-//   return (
-//     <section
-//       id="home"
-//       className="flex min-h-screen items-center justify-center bg-[#f0f3f9] px-6 pt-[72px] text-center"
-//     >
-//       <div className="mx-auto max-w-4xl">
-
-//         <p className="mb-6 font-sans text-sm font-semibold uppercase tracking-[0.25em] text-purple-600 sm:text-base">
-//           Hello, Welcome to my Portfolio
-//         </p>
-
-//         <h1 className="text-6xl! font-semibold leading-tight tracking-[-0.04em] text-gray-950 sm:text-5xl md:text-6xl lg:text-7xl">
-//           I'm <span className="text-purple-600">Biporshi Chakma</span>
-//         </h1>
-
-//         <h2 className="mt-7 min-h-[42px] font-[Poppins] text-xl font-semibold tracking-tight text-gray-700 sm:text-2xl md:text-3xl">
-//           {text}
-//           <span className="ml-1 animate-pulse font-normal text-purple-600">
-//             |
-//           </span>
-//         </h2>
-
-//         <p className="mx-auto mt-7 max-w-3xl font-sans text-base font-normal leading-8 tracking-[0.01em] text-gray-600 sm:text-[20px] md:text-md">
-//          An Aspiring Full-Stack Developer focused on building and managing modern Websites and Web Applications that deliver seamless user experiences and contribute to overall product success.
-//         </p>
-
-//         <div className="mt-10 flex flex-wrap justify-center gap-5">
-
-//           <a
-//             href="/resume.pdf"
-//             target="_blank"
-//             rel="noopener noreferrer"
-//             className="inline-flex items-center gap-2 rounded-lg bg-purple-600 px-8 py-3.5 font-sans text-base font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-purple-700 hover:shadow-lg"
-//           >
-//             Resume
-//             <Download size={18} />
-//           </a>
-
-//           <a
-//             href="#contact"
-//             className="inline-flex items-center gap-2 rounded-lg border-2 border-purple-600 px-8 py-3.5 font-sans text-base font-semibold text-purple-700 transition-all duration-300 hover:-translate-y-1 hover:bg-purple-600 hover:text-white"
-//           >
-//             Contact Me
-//             <ArrowUpRight size={19} />
-//           </a>
-
-//         </div>
-
-//       </div>
-//     </section>
-//   );
-// }
-
-
-
-
-
 "use client";
 
 import { useEffect, useState } from "react";
@@ -292,21 +193,50 @@ export default function Hero() {
           </div>
 
           {/* Floating Icon Cards */}
-          <div className="absolute -left-1 top-12 z-20 rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-left-5">
+          {/* <div className="absolute -left-1 top-12 z-20  animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-left-5">
             <Code2 size={27} />
           </div>
 
-          <div className="absolute -right-1 top-20 z-20 rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-right-5">
+          <div className="absolute -right-1 top-20 z-20  animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-right-5">
             <Braces size={27} />
           </div>
 
-          <div className="absolute -bottom-2 left-8 z-20 rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:left-3">
+          <div className="absolute -bottom-2 left-8 z-20  animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:left-3">
             <Layers size={27} />
           </div>
 
-          <div className="absolute -bottom-4 right-8 z-20 rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:right-3">
+          <div className="absolute -bottom-4 right-8 z-20  animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:right-3">
             <Sparkles size={27} />
-          </div>
+          </div> */}
+
+
+                      <div
+  className="absolute -left-1 top-12 z-20 animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-left-5"
+  style={{ animationDuration: "2.1s", animationDelay: "0s" }}
+>
+  <Code2 size={27} />
+</div>
+
+<div
+  className="absolute -right-1 top-20 z-20 animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-right-5"
+  style={{ animationDuration: "2.7s", animationDelay: "0.7s" }}
+>
+  <Braces size={27} />
+</div>
+
+<div
+  className="absolute -bottom-2 left-8 z-20 animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:left-3"
+  style={{ animationDuration: "3.2s", animationDelay: "1.3s" }}
+>
+  <Layers size={27} />
+</div>
+
+<div
+  className="absolute -bottom-4 right-8 z-20 animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:right-3"
+  style={{ animationDuration: "2.5s", animationDelay: "1.9s" }}
+>
+  <Sparkles size={27} />
+</div>
         </div>
       </div>
     </section>
