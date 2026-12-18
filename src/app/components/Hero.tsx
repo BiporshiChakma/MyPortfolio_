@@ -192,23 +192,6 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Floating Icon Cards */}
-          {/* <div className="absolute -left-1 top-12 z-20  animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-left-5">
-            <Code2 size={27} />
-          </div>
-
-          <div className="absolute -right-1 top-20 z-20  animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-right-5">
-            <Braces size={27} />
-          </div>
-
-          <div className="absolute -bottom-2 left-8 z-20  animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:left-3">
-            <Layers size={27} />
-          </div>
-
-          <div className="absolute -bottom-4 right-8 z-20  animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:right-3">
-            <Sparkles size={27} />
-          </div> */}
-
 
                       <div
   className="absolute -left-1 top-12 z-20 animate-bounce rounded-2xl border border-white bg-white p-4 text-purple-600 shadow-lg shadow-purple-900/10 sm:-left-5"
